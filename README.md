@@ -123,7 +123,11 @@ We thank the authors of VeReMiVNDN for releasing the dataset and simulator openl
 
 ## License
 
-[Choose a license before making the repository public. A common choice is MIT for the notebooks and CC BY 4.0 for the result files.]
+The notebooks in this repository are released under the [MIT License](LICENSE).
+
+The result files (`Mine_*.zip` and `Mine_baseline_results.csv`) are released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+The VeReMiVNDN dataset is not included in this repository. It is distributed by its authors under CC BY 4.0; see their repository for its terms.
 
 ## Contact
 
