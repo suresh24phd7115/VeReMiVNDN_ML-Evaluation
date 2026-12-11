@@ -55,6 +55,7 @@ The dataset is not redistributed here. Please cite its authors (see [Citation](#
 | `Mine_nb3_results.zip` | Results of notebook 3 from our run |
 | `Mine_nb4_results.zip` | Results and figures (PNG and PDF) of notebook 4 from our run |
 | `Mine_nb5_results.zip` | Results of notebook 5 from our run |
+| `VeReMiVNDN_supplementary_nb6.ipynb` | Recomputes the dataset facts quoted in the paper (Sections III to V-E) and checks each against the published value |
 
 The notebooks name their output archives `audit_results.zip`, `nb3_results.zip`, `nb4_results.zip` and `nb5_results.zip`; the files here carry a `Mine_` prefix to mark them as our reference runs.
 
@@ -74,6 +75,7 @@ Each notebook is self-contained: it downloads the dataset, converts it to a sing
 | 3 | 30–45 min | 45–60 min |
 | 4 | 15 min | 45–60 min |
 | 5 | 20 min | about 2 h (set `RUN_GRU = False` in section 1 to skip the GRU part, about 40 min) |
+| 6 | about 10 min (no GPU needed) | about 10 min |
 
 Times include the download and conversion, which take about 10 minutes the first time in a session.
 
