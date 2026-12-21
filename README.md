@@ -138,9 +138,9 @@ We thank the authors of VeReMiVNDN for releasing the dataset and simulator openl
 
 ## License
 
-- Notebooks: [MIT License] (see `LICENSE`).
+- Notebooks: MIT License (see `LICENSE`).
 - Result files (`Mine_*`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- The VeReMiVNDN dataset is not included in this repository. It is distributed by its authors under [CC BY 4.0] (https://creativecommons.org/licenses/by/4.0/) ; see their repository for its terms.
+- The VeReMiVNDN dataset is not included in this repository. It is distributed by its authors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ; see their repository for its terms.
 
 ## Contact
 - Ganesh Reddy Karri (corresponding author), School of Computer Science and Engineering, VIT-AP University, India — ganesh.reddy@vitap.ac.in
